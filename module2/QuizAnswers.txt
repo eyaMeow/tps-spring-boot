@@ -1,0 +1,31 @@
+Quiz: Spring MVC and Thymeleaf - Answers
+
+1. What is the primary purpose of the DispatcherServlet in Spring MVC?
+   Answer: B) Acting as the front controller that processes all HTTP requests
+
+2. Which annotation is used to map HTTP GET requests to a specific controller method?
+   Answer: B) @GetMapping
+
+3. How do you add data to the Model in a Spring MVC controller?
+   Answer: C) model.addAttribute(“key”, value)
+
+4. Which Thymeleaf attribute is used to iterate over a collection?
+   Answer: D) th:each
+
+5. Where should static resources be placed in a Spring Boot application?
+   Answer: B) src/main/resources/static
+
+6. Which annotation is used to handle form validation errors in a controller?
+   Answer: C) @BindingResult
+
+7. How do you display validation error messages in a Thymeleaf template?
+   Answer: A) th:errors
+
+8. Which Thymeleaf attribute is used for conditional rendering based on a condition being true?
+   Answer: B) th:if
+
+9. How does Spring Boot know to use Thymeleaf as the template engine?
+   Answer: A) It automatically detects the Thymeleaf dependency
+
+10. What is the purpose of the @ModelAttribute annotation?
+    Answer: B) To bind a method parameter or return value to a model attribute

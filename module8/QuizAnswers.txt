@@ -1,0 +1,31 @@
+Quiz: API Gateway and Circuit Breaking - Answers
+
+1. What is the primary purpose of an API Gateway in a microservices architecture?
+   Answer: b) To provide a single entry point for all client requests
+
+2. Which of the following is NOT a typical function of an API Gateway?
+   Answer: c) Service implementation
+
+3. In the circuit breaker pattern, what happens in the “Open” state?
+   Answer: b) Requests are rejected immediately without calling the service
+
+4. Which component in Spring Cloud Gateway determines if a route should be taken?
+   Answer: b) Predicates
+
+5. What is the benefit of using a reactive API Gateway like Spring Cloud Gateway?
+   Answer: a) It uses less memory for handling connections
+
+6. In the context of API Gateways, what is “request collapsing”?
+   Answer: b) Combining multiple client requests into a single backend request
+
+7. Which circuit breaker state allows a limited number of test requests through to check if the service has recovered?
+   Answer: c) Half-Open
+
+8. What is rate limiting used for in an API Gateway?
+   Answer: b) To protect services from being overwhelmed
+
+9. Which of the following is a valid predicate in Spring Cloud Gateway?
+   Answer: a) After=2023-01-01T00:00:00Z
+
+10. What happens when a request matches multiple routes in Spring Cloud Gateway?
+    Answer: c) The first matching route in order of declaration is chosen

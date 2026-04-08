@@ -1,0 +1,31 @@
+Quiz: Dockerizing Spring Boot Applications - Answers
+
+1. What is the primary benefit of using containers for Spring Boot applications?
+   Answer: c) Consistent environment across development, testing, and production
+
+2. In a Dockerfile, which instruction creates a new layer in the Docker image?
+   Answer: d) All of the above (FROM, LABEL, ENV, RUN, COPY, ADD)
+
+3. Which of the following is NOT a best practice when containerizing Spring Boot applications?
+   Answer: b) Running the application as a root user
+
+4. What is the purpose of Docker Compose?
+   Answer: b) To define and run multi-container Docker applications
+
+5. When running a Spring Boot application in a container, which property typically needs to be set to ensure the application is accessible from outside the container?
+   Answer: c) server.address (or effectively mapping ports)
+
+6. What is a Docker volume used for?
+   Answer: b) To provide persistent storage for containers
+
+7. Which of the following is NOT a component of Docker?
+   Answer: b) Docker Pod (A Pod is a Kubernetes concept)
+
+8. What is the recommended approach for handling logs in containerized Spring Boot applications?
+   Answer: c) Log to standard output/error streams
+
+9. What is a multi-stage build in Docker?
+   Answer: c) Using one stage to build the application and another stage for the runtime image
+
+10. Which tool would you use to deploy and manage multiple containers across a cluster of machines?
+    Answer: b) Kubernetes

@@ -1,0 +1,31 @@
+Quiz: Automated Testing in Spring Boot - Answers
+
+1. Which annotation is used to mark a method as a test in JUnit 5?
+   Answer: c) @Test
+
+2. Which Spring Boot test annotation is used to test only the web layer?
+   Answer: b) @WebMvcTest
+
+3. What is the purpose of Mockito in testing?
+   Answer: c) To create mock objects for dependencies
+
+4. Which annotation is used to execute code before each test method?
+   Answer: b) @BeforeEach
+
+5. What is Test-Driven Development (TDD)?
+   Answer: c) Writing tests first, then implementing features to pass those tests
+
+6. Which test type provides the most comprehensive verification but is typically slowest to run?
+   Answer: c) End-to-end tests
+
+7. What does the MockMvc class allow you to test?
+   Answer: c) Web controllers without starting a server
+
+8. Which of these is NOT a benefit of automated testing?
+   Answer: c) Reduced need for code reviews
+
+9. What is the purpose of JaCoCo in a Spring Boot project?
+   Answer: b) To measure code coverage
+
+10. Which annotation is used to test JPA repositories in isolation?
+    Answer: c) @DataJpaTest

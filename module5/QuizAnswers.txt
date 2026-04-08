@@ -1,0 +1,31 @@
+Quiz: Redis Caching with Spring Boot - Answers
+
+1. What is the primary purpose of implementing caching in an application?
+   Answer: b) To reduce latency and improve performance
+
+2. Which annotation in Spring Boot enables caching support for an application?
+   Answer: c) @EnableCaching
+
+3. What does a “cache hit” refer to?
+   Answer: c) When requested data is found in the cache
+
+4. Which Redis feature makes it particularly suitable for caching?
+   Answer: b) In-memory storage
+
+5. Which Spring annotation is used to indicate that a method’s result should be cached?
+   Answer: c) @Cacheable
+
+6. What is a common issue that occurs when multiple requests try to rebuild a cache entry simultaneously?
+   Answer: b) Cache stampede
+
+7. What does TTL stand for in the context of Redis caching?
+   Answer: a) Time To Live
+
+8. Which caching strategy checks the cache first and only loads from the database if the data is not found in the cache?
+   Answer: c) Cache-Aside
+
+9. What property would you set in application.properties to specify the Redis server host?
+   Answer: c) spring.redis.host
+
+10. Which of the following is NOT a valid cache eviction policy?
+    Answer: c) MFU (Most Frequently Used)

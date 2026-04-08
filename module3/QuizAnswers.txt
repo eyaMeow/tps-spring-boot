@@ -1,0 +1,31 @@
+Quiz: RESTful Web Services - Answers
+
+1. What does REST stand for?
+   Answer: a) Representational State Transfer
+
+2. Which HTTP method should be used to retrieve a resource without modifying it?
+   Answer: b) GET
+
+3. Which HTTP status code is most appropriate for a successful resource creation?
+   Answer: b) 201 Created
+
+4. In Spring Boot, which annotation combines @Controller and @ResponseBody?
+   Answer: c) @RestController
+
+5. Which annotation is used to extract values from the URI path in Spring Boot?
+   Answer: a) @PathVariable
+
+6. Which is NOT a characteristic of a RESTful service?
+   Answer: d) Session management
+
+7. To validate a request body in Spring Boot, which annotation is used?
+   Answer: b) @Valid
+
+8. Which Spring Boot starter is used to add monitoring and management capabilities?
+   Answer: c) spring-boot-starter-actuator
+
+9. Which HTTP method is idempotent?
+   Answer: a) GET
+
+10. In a RESTful API, what is the recommended way to name resources?
+    Answer: c) Use plural nouns like /books

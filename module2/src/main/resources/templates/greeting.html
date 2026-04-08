@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Greeting</title>
+</head>
+<body>
+    <h1 th:text="#{greeting}">Hello</h1>
+    <p th:text="${message}">Message will be replaced here</p>
+    
+    <nav>
+        <a th:href="@{?lang=en}">English</a> |
+        <a th:href="@{?lang=fr}">French</a> |
+        <a th:href="@{?lang=es}">Spanish</a>
+    </nav>
+</body>
+</html>

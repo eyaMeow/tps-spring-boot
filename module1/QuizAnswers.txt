@@ -1,0 +1,31 @@
+Quiz: Spring Boot Fundamentals - Answers
+
+1. What is the primary advantage of using Spring Boot over the traditional Spring Framework?
+   Answer: B) It simplifies application development with auto-configuration
+
+2. Which annotation is used to mark the main class of a Spring Boot application?
+   Answer: C) @SpringBootApplication
+
+3. What does the @EnableAutoConfiguration annotation do?
+   Answer: B) Automatically configures the application based on dependencies
+
+4. Which of the following is NOT a feature of Spring Boot?
+   Answer: C) Mandatory XML configuration
+
+5. What are Spring Boot Starters?
+   Answer: C) Dependency descriptors that simplify dependency management
+
+6. Which embedded servers can be used with Spring Boot? (Choose all that apply)
+   Answer: A, B, C (Tomcat, Jetty, Undertow)
+
+7. What file is commonly used to externalize configuration in Spring Boot?
+   Answer: B) application.properties
+
+8. How do you typically run a packaged Spring Boot application?
+   Answer: B) java -jar application.jar
+
+9. Which annotation would you use to create a RESTful controller in Spring Boot?
+   Answer: B) @RestController
+
+10. What is the default port that a Spring Boot web application runs on?
+    Answer: A) 8080

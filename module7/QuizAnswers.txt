@@ -1,0 +1,31 @@
+Quiz: Spring Cloud and Microservices - Answers
+
+1. What is the primary benefit of a microservices architecture?
+   Answer: b) Independent development and deployment of services
+
+2. What is the role of Eureka in a Spring Cloud microservices architecture?
+   Answer: c) Service discovery
+
+3. Which Spring Cloud component is used for declarative REST client implementation?
+   Answer: b) Feign
+
+4. What is the purpose of a Circuit Breaker pattern in microservices?
+   Answer: b) To prevent cascading failures when services are unavailable
+
+5. Which of the following is NOT a characteristic of microservices?
+   Answer: b) Services share a single database (Note: In microservices, each service typically manages its own database)
+
+6. What does Spring Cloud Config Server provide?
+   Answer: b) Centralized external configuration management
+
+7. In a microservices architecture, how is data typically managed?
+   Answer: b) Each service manages its own database
+
+8. What is a “bounded context” in relation to microservices?
+   Answer: b) A strategic design approach defining the specific responsibility of a service
+
+9. Which pattern helps in implementing fault tolerance in microservices?
+   Answer: c) Circuit Breaker pattern
+
+10. What is the role of a client-side load balancer like Ribbon in microservices?
+    Answer: a) To distribute incoming requests across multiple service instances

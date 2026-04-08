@@ -1,0 +1,32 @@
+Quiz: Spring Data JPA - Answers
+
+1. What is the primary benefit of using Spring Data JPA?
+   Answer: b) It reduces the amount of boilerplate code needed for data access
+
+2. Which annotation marks a Java class as a JPA entity?
+   Answer: c) @Entity
+
+3. What does the @Id annotation signify in JPA?
+   Answer: b) It designates a field as the primary key
+
+4. Which of the following is NOT a valid relationship annotation in JPA?
+   Answer: d) @OneToFew
+
+5. What does the following repository method signature do?
+   List<Book> findByTitleContainingIgnoreCase(String title);
+   Answer: b) Finds books with titles that contain the input string (case-insensitive)
+
+6. In Spring Data JPA, which of the following is automatically provided when you extend JpaRepository?
+   Answer: c) Basic CRUD operations like save() and findById()
+
+7. What is the purpose of the @Transactional annotation?
+   Answer: b) To mark a method as requiring transaction management
+
+8. Which configuration property would you use to have Hibernate automatically update your database schema?
+   Answer: a) spring.jpa.hibernate.ddl-auto=update
+
+9. Which tool would you use for database schema migration in a Spring Boot application?
+   Answer: b) Flyway or Liquibase
+
+10. What is the N+1 query problem in JPA?
+    Answer: c) When loading a collection of N entities requires N+1 database queries
